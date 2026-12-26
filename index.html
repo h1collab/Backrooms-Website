@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en" data-locale="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141510">
+  <meta name="description" content="Backrooms: Exit Protocol is an independently developed exploration and survival horror game. Explore the facility archive and current development status.">
+  <title>Backrooms: Exit Protocol — The Field Archive</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-key="skip">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Backrooms Exit Protocol">
+        <img src="assets/icon.png" width="38" height="38" alt="">
+        <span><strong>BACKROOMS</strong><small>EXIT PROTOCOL</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-key="menu">Menu</button>
+      <nav id="primary-nav" class="nav" aria-label="Primary">
+        <a href="#game" data-key="nav.game">Game</a>
+        <a href="#levels" data-key="nav.levels">Levels</a>
+        <a href="#salvage" data-key="nav.salvage">Archive Salvage</a>
+        <a href="#updates" data-key="nav.updates">Updates</a>
+        <a href="#downloads" data-key="nav.downloads">Downloads</a>
+      </nav>
+      <div class="locale-selector">
+        <label for="locale" class="sr-only" data-key="language">Language</label>
+        <select id="locale" aria-label="Language"><option value="en">EN</option><option value="zh">简中</option><option value="it">IT</option></select>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/level-0.png" width="1280" height="720" alt="Yellow wallpaper, worn carpet and fluorescent lights in an actual Godot render of Level 0" fetchpriority="high">
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="hero-grid wrap">
+        <div class="hero-content">
+          <div class="eyebrow hero-label"><span class="signal" aria-hidden="true"></span><span data-key="hero.label">FIELD ARCHIVE / TRANSMISSION 001</span></div>
+          <h1 id="hero-title">BACKROOMS<span>EXIT PROTOCOL</span></h1>
+          <p class="hero-tagline" data-key="hero.tagline">The signal ends where the walls begin.</p>
+          <p class="hero-copy" data-key="hero.copy">An independent exploration and survival horror game. Follow the transmission, navigate impossible spaces, and find a way out.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#levels"><span data-key="hero.cta">Explore the game</span><span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#downloads" data-key="hero.release">Release status</a>
+          </div>
+        </div>
+        <div class="hero-index"><span class="tiny">REC / 00</span><span data-key="hero.capture">Level 0 · Actual development render</span></div>
+      </div>
+      <div class="archive-bar"><div class="wrap archive-inner"><span data-key="hero.status"><i class="status-point"></i> IN DEVELOPMENT</span><span data-key="hero.platforms">ANDROID / PC TARGETS</span><span data-key="hero.version">INTERNAL QA 1.10.84</span></div></div>
+    </section>
+    <section id="game" class="section wrap">
+      <div class="section-heading reveal">
+        <div class="eyebrow" data-key="game.kicker">01 / THE GAME</div>
+        <h2 data-key="game.title">There is no familiar way home.</h2>
+        <p data-key="game.copy">Exit Protocol is a first-person horror campaign built around places that feel familiar and wrong at the same time. Explore, listen carefully, solve environmental puzzles and survive the places between the transmissions.</p>
+      </div>
+      <div class="feature-grid reveal">
+        <article class="feature"><span class="feature-index">01</span><h3 data-key="game.f1.title">Explore</h3><p data-key="game.f1.copy">Distinct liminal environments, routes and clues.</p></article>
+        <article class="feature"><span class="feature-index">02</span><h3 data-key="game.f2.title">Survive</h3><p data-key="game.f2.copy">Unpredictable spaces, darkness and tense pursuits.</p></article>
+        <article class="feature"><span class="feature-index">03</span><h3 data-key="game.f3.title">Find the signal</h3><p data-key="game.f3.copy">Environmental interactions, transmissions and hidden story threads.</p></article>
+      </div>
+    </section>
+    <section id="levels" class="section section-dark">
+      <div class="wrap">
+        <div class="section-heading split-heading reveal"><div><div class="eyebrow" data-key="levels.kicker">02 / FIELD RECORDS</div><h2 data-key="levels.title">The mainline.</h2></div><p data-key="levels.copy">Eight environments currently represented in development. Every image below is an actual Godot capture, not a concept rendering. Select a record to inspect it.</p></div>
+        <div class="level-showcase reveal">
+          <div class="level-visual">
+            <img id="level-image" src="assets/level-0.png" width="1280" height="720" alt="Level 0 in-engine capture">
+            <span class="level-record" id="level-record">RECORD / 00</span>
+            <button type="button" class="image-zoom" data-image="level" aria-label="View full screenshot" data-key="view.image">View image ↗</button>
+          </div>
+          <div class="level-description" aria-live="polite">
+            <span class="tag" data-key="levels.tag">DEVELOPMENT CAPTURE</span>
+            <h3 id="level-title">Level 0 — The Yellow Rooms</h3>
+            <p id="level-copy">Yellow wallpaper, damp carpet and fluorescent lighting. The first space challenges what you think you know about direction and distance.</p>
+            <div class="level-step"><button id="level-prev" type="button" aria-label="Previous level">←</button><span id="level-count">01 / 08</span><button id="level-next" type="button" aria-label="Next level">→</button></div>
+          </div>
+        </div>
+        <div class="level-tabs" id="level-tabs" aria-label="Select level" role="group">
+          <button type="button" data-level="0" aria-pressed="true"><span>00</span><span>Level 0</span></button>
+          <button type="button" data-level="1" aria-pressed="false"><span>01</span><span>Level !</span></button>
+          <button type="button" data-level="2" aria-pressed="false"><span>02</span><span>Level 1</span></button>
+          <button type="button" data-level="3" aria-pressed="false"><span>03</span><span>Level 94</span></button>
+          <button type="button" data-level="4" aria-pressed="false"><span>04</span><span>Level 37</span></button>
+          <button type="button" data-level="5" aria-pressed="false"><span>05</span><span>Level 188</span></button>
+          <button type="button" data-level="6" aria-pressed="false"><span>06</span><span>C-324</span></button>
+          <button type="button" data-level="7" aria-pressed="false"><span>07</span><span>Floor 1000</span></button>
+        </div>
+      </div>
+    </section>
+    <section id="salvage" class="section wrap">
+      <div class="section-heading split-heading reveal"><div><div class="eyebrow" data-key="salvage.kicker">03 / INDEPENDENT MODE</div><h2>Archive Salvage.</h2></div><p data-key="salvage.copy">Descend into the after-hours market, recover anomalous objects and get them back to camp. A separate third-person expedition mode under development.</p></div>
+      <div class="salvage-layout reveal">
+        <figure class="frame"><img src="assets/salvage-market.png" width="1280" height="720" alt="Atlas in the second-floor market during actual game QA" loading="lazy"><figcaption data-key="salvage.market.caption">Native capture / 2F — Fresh & Frozen</figcaption><button class="image-zoom" data-image="assets/salvage-market.png" aria-label="View screenshot" type="button" data-key="view.image">View image ↗</button></figure>
+        <div class="expedition-panel">
+          <div class="eyebrow" data-key="salvage.protocol">EXPEDITION PROTOCOL</div>
+          <div class="expedition-step"><b>01</b><div><h3 data-key="salvage.s1.title">Search the five floors</h3><p data-key="salvage.s1.copy">Explore the market, use stairs and consult the survey map.</p></div></div>
+          <div class="expedition-step"><b>02</b><div><h3 data-key="salvage.s2.title">Recover valuable relics</h3><p data-key="salvage.s2.copy">Open chests, inspect objects and manage your satchel.</p></div></div>
+          <div class="expedition-step"><b>03</b><div><h3 data-key="salvage.s3.title">Make it back</h3><p data-key="salvage.s3.copy">Deposit the recovery, take the extraction lift and settle at camp.</p></div></div>
+          <div class="panel-note" data-key="salvage.note">The complete five-floor flow has been exercised in internal native QA. Android milestone acceptance is still pending.</div>
+        </div>
+      </div>
+      <div class="image-pair reveal">
+        <figure class="frame"><img src="assets/salvage-chest.png" width="1280" height="720" alt="A chest in the actual Archive Salvage scene" loading="lazy"><figcaption data-key="salvage.chest.caption">Recovered relics / Chest interaction</figcaption><button class="image-zoom" data-image="assets/salvage-chest.png" type="button" aria-label="View screenshot" data-key="view.image">View image ↗</button></figure>
+        <figure class="frame"><img src="assets/salvage-map.png" width="1280" height="720" alt="Archive Salvage in-game survey map" loading="lazy"><figcaption data-key="salvage.map.caption">Survey archive / Map navigation</figcaption><button class="image-zoom" data-image="assets/salvage-map.png" type="button" aria-label="View screenshot" data-key="view.image">View image ↗</button></figure>
+      </div>
+    </section>
+    <section id="characters" class="section characters section-dark">
+      <div class="wrap">
+        <div class="section-heading split-heading reveal"><div><div class="eyebrow" data-key="char.kicker">04 / PERSONNEL FILES</div><h2 data-key="char.title">Field personnel.</h2></div><p data-key="char.copy">The approved default explorer and the separate character research programme.</p></div>
+        <div class="atlas-card reveal">
+          <figure class="frame"><img src="assets/atlas.png" width="1280" height="720" alt="Atlas and the actual extraction settlement screen" loading="lazy"><figcaption data-key="char.atlas.caption">Actual settlement capture / Atlas</figcaption><button class="image-zoom" data-image="assets/atlas.png" aria-label="View screenshot" type="button" data-key="view.image">View image ↗</button></figure>
+          <div class="atlas-info"><span class="tag tag-live" data-key="char.atlas.tag">DEFAULT EXPLORER · INTERNAL BUILD</span><h3>Atlas</h3><p data-key="char.atlas.copy">The Archive Salvage explorer in the verified development baseline. The existing model remains the default while other candidates are evaluated.</p></div>
+        </div>
+        <div class="research-grid reveal">
+          <article><span class="tag" data-key="char.kip.tag">EXPERIMENTAL</span><h3>KIP</h3><p data-key="char.kip.copy">Original explorer character research. Movement and animation acceptance are unfinished; Atlas remains the default.</p></article>
+          <article><span class="tag" data-key="char.hunt.tag">OFFLINE PROTOTYPE</span><h3>The Hunt</h3><p data-key="char.hunt.copy">Separate 1v4 asymmetric horror research with offline AI. Not a released mode.</p></article>
+          <article><span class="tag" data-key="char.warden.tag">ART RESEARCH PAUSED</span><h3>Warden</h3><p data-key="char.warden.copy">Original supernatural pursuer concept; final art and flight mechanics are not approved or released.</p></article>
+          <article><span class="tag" data-key="char.night.tag">RESEARCH ONLY</span><h3>Night Shift</h3><p data-key="char.night.copy">An original facility-survival concept. Development is frozen at the design research stage.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="updates" class="section wrap">
+      <div class="section-heading split-heading reveal"><div><div class="eyebrow" data-key="updates.kicker">05 / FACILITY BULLETIN</div><h2 data-key="updates.title">Development transmissions.</h2></div><p data-key="updates.copy">Project updates, verified milestones and honest status. These are development notes, not public patch releases.</p></div>
+      <div class="updates-layout reveal">
+        <figure class="frame"><img src="assets/bulletin.png" width="1280" height="720" alt="Actual Facility Bulletin in-game interface" loading="lazy"><figcaption data-key="updates.bulletin.caption">Facility Bulletin / Actual Godot interface</figcaption><button class="image-zoom" data-image="assets/bulletin.png" aria-label="View screenshot" type="button" data-key="view.image">View image ↗</button></figure>
+        <div class="bulletin-list">
+          <details open><summary><span class="bulletin-date">2026-12-26</span><span data-key="updates.a.title">Stability milestone</span></summary><p data-key="updates.a.copy">Internal integration includes version-code consistency, Level ! obstacle navigation, WebRTC safety preflight, relic inspection focus recovery and the Atlas UV repair. Independent tests and native visuals are archived. This is not a public release.</p></details>
+          <details><summary><span class="bulletin-date">2026-12-26</span><span data-key="updates.b.title">Continuous Salvage verification</span></summary><p data-key="updates.b.copy">A native software-rendered QA run completed all five floors, actual loot recovery, extraction, settlement and re-entry. Physical Android acceptance is still pending.</p></details>
+          <details><summary><span class="bulletin-date">2026-12-25</span><span data-key="updates.c.title">Recovery and safeguards</span></summary><p data-key="updates.c.copy">The recovered project was tested against a fixed Godot version. Candidate fixes and research are kept separate from the official release history.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="history" class="section section-dark">
+      <div class="wrap">
+        <div class="section-heading reveal"><div class="eyebrow" data-key="history.kicker">06 / VERSION RECORD</div><h2 data-key="history.title">A documented build, not a release claim.</h2><p data-key="history.copy">Public release dates and downloads are kept separate from internal QA records.</p></div>
+        <div class="history-list reveal">
+          <article><div><strong>1.10.84</strong><span>QA / 186</span></div><div><h3 data-key="history.h1">Internal recovered and integrated baseline</h3><p data-key="history.p1">Version name retained from the recovered project; Android internal version code corrected to 186. This is not the lost Play Build 188, nor a newly published version.</p></div><time datetime="2026-12-26">2026-12-26</time></article>
+          <article><div><strong>Recovery</strong><span>001</span></div><div><h3 data-key="history.h2">Recovery audit</h3><p data-key="history.p2">Source restoration, engine compatibility and regression checks were recorded separately from all experimental candidates.</p></div><time datetime="2026-12-25">2026-12-25</time></article>
+        </div>
+      </div>
+    </section>
+    <section id="downloads" class="section wrap">
+      <div class="section-heading reveal"><div class="eyebrow" data-key="downloads.kicker">07 / RELEASE ACCESS</div><h2 data-key="downloads.title">Download center.</h2><p data-key="downloads.copy">A verified public download will be provided here when a formal release and its distribution link are approved.</p></div>
+      <div class="download-grid reveal">
+        <article class="download-card"><span class="platform">ANDROID</span><h3 data-key="downloads.android">Android</h3><span class="tag" data-key="downloads.unavailable">NO VERIFIED PUBLIC DOWNLOAD</span><p data-key="downloads.android.copy">ARM64 is a development target. Internal test APKs are not public builds.</p></article>
+        <article class="download-card"><span class="platform">PC</span><h3 data-key="downloads.pc">PC</h3><span class="tag" data-key="downloads.unavailable">NO VERIFIED PUBLIC DOWNLOAD</span><p data-key="downloads.pc.copy">Desktop validation is in progress. A public installer has not been verified for this site.</p></article>
+      </div>
+      <p class="notice reveal" data-key="downloads.note"><strong>Release notice:</strong> this website does not distribute private QA builds, source code, unofficial mirrors or fabricated download links. Please check the Facility Bulletin for development status.</p>
+    </section>
+    <section id="faq" class="section section-dark">
+      <div class="wrap">
+        <div class="section-heading reveal"><div class="eyebrow" data-key="faq.kicker">08 / OPERATIONS DESK</div><h2>FAQ</h2></div>
+        <div class="faq-list reveal">
+          <details><summary data-key="faq.q1">What is Backrooms: Exit Protocol?</summary><p data-key="faq.a1">An independently developed exploration and survival horror game with a first-person campaign and a separate Archive Salvage expedition mode.</p></details>
+          <details><summary data-key="faq.q2">Can I download it now?</summary><p data-key="faq.a2">This site has no verified public download at this time. Internal QA builds are intentionally separate from public releases.</p></details>
+          <details><summary data-key="faq.q3">Is it coming to Android and PC?</summary><p data-key="faq.a3">Android and PC are development targets. Device compatibility, final requirements and distribution will be confirmed at release.</p></details>
+          <details><summary data-key="faq.q4">Is multiplayer available?</summary><p data-key="faq.a4">Network features remain under independent verification. This site does not advertise an approved public multiplayer service.</p></details>
+          <details><summary data-key="faq.q5">Are The Hunt, Night Shift or Warden available?</summary><p data-key="faq.a5">No. These are distinct research or experimental development projects, not released features. KIP is also an experimental character candidate.</p></details>
+          <details><summary data-key="faq.q6">Are these images from the game?</summary><p data-key="faq.a6">Yes. The featured game images are actual Godot development captures; the game icon is original icon artwork. The captures are not promises of final art or device performance.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="privacy" class="section wrap legal-section">
+      <div class="section-heading"><div class="eyebrow" data-key="privacy.kicker">09 / SITE INFORMATION</div><h2 data-key="privacy.title">Privacy policy.</h2></div>
+      <div class="legal-copy">
+        <p data-key="privacy.p1">This static website does not provide sign-in, contact forms, analytics, advertising, tracking cookies or account registration. The language selector stores the preference locally in your browser when storage is available.</p>
+        <p data-key="privacy.p2">Like other websites, its hosting provider may receive ordinary technical request data. This policy applies to this website only; app-specific privacy notices and distribution information will be provided separately before a public game release.</p>
+      </div>
+    </section>
+    <section id="contact" class="section section-contact">
+      <div class="wrap contact-content"><div><div class="eyebrow" data-key="contact.kicker">10 / CONTACT</div><h2 data-key="contact.title">Keep the transmission open.</h2><p data-key="contact.copy">A public support or press contact has not yet been published. Please refer to the official project updates for future contact information.</p></div><a class="button button-primary" href="#updates"><span data-key="contact.cta">Read the updates</span><span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#top"><img src="assets/icon.png" width="34" height="34" alt=""><span><strong>BACKROOMS</strong><small>EXIT PROTOCOL</small></span></a><p data-key="footer.note">Independent game development · Development preview</p><nav aria-label="Footer"><a href="#history" data-key="footer.history">Version history</a><a href="#privacy" data-key="footer.privacy">Privacy</a><a href="#contact" data-key="footer.contact">Contact</a></nav></div></footer>
+  <dialog id="image-dialog" class="image-dialog" aria-label="Screenshot viewer"><div class="dialog-bar"><span data-key="dialog.title">ACTUAL GODOT CAPTURE</span><button id="dialog-close" type="button" aria-label="Close screenshot" data-key="dialog.close">Close ×</button></div><img id="dialog-image" alt="Full-size development screenshot"></dialog>
+</body>
+</html>
